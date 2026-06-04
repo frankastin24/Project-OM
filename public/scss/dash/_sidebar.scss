@@ -1,0 +1,74 @@
+@use '../globals' as *;
+
+.sidebar {
+    background: $primary-color;
+    color: #fff;
+    height: 100vh;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    padding: 0px 0px;
+    top: 0;
+    left: 0;
+
+    img {
+        width: 100px;
+        margin:20px auto;
+    }
+
+    button {
+        background: transparent;
+        border: none;
+        color: #fff;
+        font-size: 18px;
+        padding: 20px 20px;
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        cursor: pointer;
+        border-radius: 0px;
+
+        &:first-child {
+            border-top: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        &.has-sub-menu.active {
+            padding-bottom:0px;
+        }
+
+        .sub-menu {
+            display: none;
+            flex-direction: column;
+           padding:0;
+              margin-top: 10px;
+   
+
+
+   
+ li {
+                font-size: 16px;
+                padding: 10px 0px;
+                  padding-left: 5px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+
+                &:first-child {
+                    border-top: 1px solid rgba(255, 255, 255, 0.3);
+                }
+                 &:last-child {
+                    border-bottom: none;
+                }
+            }
+
+           
+        }
+
+        &.active {
+            background: $green;
+
+            .sub-menu {
+                display: flex;
+
+            }
+        }
+
+
+    }
+}

@@ -1,0 +1,9 @@
+@use 'sidebar';
+.main-content {
+        background: #a8dcdf;
+    width: calc(100% - 200px);
+    padding: 40px 80px;
+    color:#FFF;
+    min-height: 100vh;
+
+}
